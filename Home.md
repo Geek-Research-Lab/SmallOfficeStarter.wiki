@@ -8,4 +8,4 @@ For Startups / Small Businesses who have less money to invest on back-office.
 
 ### Other Benefits <br>
 * <a href="https://github.com/Geek-Research-Lab/SmallOfficeStarter">Opensource Software</a>
-* Documentation
+* <a href="https://github.com/Geek-Research-Lab/SmallOfficeStarter/wiki/Documentation">Documentation</a>
