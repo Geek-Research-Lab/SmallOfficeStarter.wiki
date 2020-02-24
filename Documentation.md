@@ -17,7 +17,7 @@ TODO
 (ii) IDE Tool: Microsoft Visual Studio <br>
 (iii) Front-end Language: Visual Basic [VB.NET] <br>
 (iv) Back-end portable database: XML <br>
-(v) Build Type: Executable .exe (x86) / DLLs <br>
+(v) Build Type: Executable .exe (x86) / <a href="https://github.com/Geek-Research-Lab/SmallOfficeStarterLibs/wiki">DLLs</a> <br>
 (vi) Operating System: Windows
 
 ### Details
