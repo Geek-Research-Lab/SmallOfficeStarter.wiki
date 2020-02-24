@@ -13,7 +13,7 @@ TODO
 ## 2. Technical Level
 
 ### Specifications
-(i) Minimum Framework: .NET 3.5 <br>
+(i) Minimum Framework: .NET 3.5 (or above) <br>
 (ii) IDE Tool: Microsoft Visual Studio <br>
 (iii) Front-end Language: Visual Basic [VB.NET] <br>
 (iv) Back-end portable database: XML <br>
