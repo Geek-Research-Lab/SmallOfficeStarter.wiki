@@ -18,7 +18,7 @@ TODO
 (iii) Front-end Language: Visual Basic [VB.NET] <br>
 (iv) Back-end portable database: XML <br>
 (v) Build Type: Executable .exe (x86) / <a href="https://github.com/Geek-Research-Lab/SmallOfficeStarterLibs/wiki">DLLs</a> <br>
-(vi) Operating System: Windows
+(vi) Operating System: Windows <br>
 (vii) Server side: Not Required
 
 ### Details
